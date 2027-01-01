@@ -37,6 +37,7 @@
     tvStartValue: document.getElementById('tvStartValue'),
 
     btnPickVideo: document.getElementById('btnPickVideo'),
+    pickLocationHint: document.getElementById('pickLocationHint'),
     fileInput: document.getElementById('videoFileInput'),
 
     cardProgress: document.getElementById('cardProgress'),
@@ -812,6 +813,22 @@
     }
   }
 
+  // ===== 按手机系统精准提示“刚下载的视频在哪找” =====
+  function renderPickLocationHint() {
+    if (!el.pickLocationHint) return;
+    const ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/i.test(ua)) {
+      el.pickLocationHint.innerHTML =
+        '刚从网页下载的视频在<strong>「选取文件 → 下载」</strong>（或「最近项目」第一条）；相册里的视频选<strong>「照片图库」</strong>。';
+    } else if (/Android/i.test(ua)) {
+      el.pickLocationHint.innerHTML =
+        '刚从网页下载的视频在<strong>「最近」</strong>第一条，或<strong>「下载 / Download」</strong>文件夹里（不会都在相册里）。';
+    } else {
+      el.pickLocationHint.innerHTML =
+        '刚从网页下载的视频默认在<strong>「下载 (Downloads)」</strong>文件夹里；手机上选<strong>「选取文件 → 下载」</strong>或<strong>「最近」</strong>第一条即可找到。';
+    }
+  }
+
   // ===== iOS 添加到主屏幕提示 + Service Worker 注册 =====
   function maybeShowIosInstallTip() {
     const isIos = /iPhone|iPad|iPod/i.test(navigator.userAgent);
@@ -840,6 +857,7 @@
 
   // 初始渲染
   renderTrimControls();
+  renderPickLocationHint();
   renderRecords();
   maybeShowIosInstallTip();
   sourceManager.initAndProbe();

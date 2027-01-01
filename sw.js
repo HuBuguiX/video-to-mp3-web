@@ -1,4 +1,4 @@
-const CACHE_NAME = 'video-to-mp3-pwa-v1.0.0';
+const CACHE_NAME = 'video-to-mp3-pwa-v1.0.1';
 const CORE_ASSETS = [
   './',
   './index.html',

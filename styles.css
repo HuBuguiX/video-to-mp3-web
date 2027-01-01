@@ -432,6 +432,20 @@ html, body {
   opacity: 0.92;
 }
 
+.pick-location-hint {
+  margin: 10px 2px 0;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.pick-location-hint strong {
+  color: var(--text-primary);
+}
+
 /* 进度卡片 */
 .progress-card {
   border: 1.5px solid var(--brand);
