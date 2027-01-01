@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01T10:50:00Z",
+  "discoveryQueries": [
+    "微信视频号 在线下载 免费 支持移动端",
+    "视频号分享链接 在线解析下载"
+  ],
+  "sources": [
+    {
+      "id": "miuistore-sph",
+      "name": "视频号在线下载（主入口）",
+      "url": "https://sph.miuistore.com/",
+      "platforms": ["视频号", "抖音", "快手", "B站"],
+      "mobileFriendly": true,
+      "priority": 1,
+      "status": "ok",
+      "origin": "user-primary",
+      "note": "极简直接，复制视频号分享链接粘贴即可下载"
+    },
+    {
+      "id": "convry-sph",
+      "name": "视频号新版下载（移动端官方镜像）",
+      "url": "https://www.convry.com/video/sph/home",
+      "platforms": ["视频号", "抖音"],
+      "mobileFriendly": true,
+      "priority": 2,
+      "status": "ok",
+      "origin": "discovered-from-primary",
+      "note": "主站页面直连的移动端新版下载入口"
+    },
+    {
+      "id": "vidoglo",
+      "name": "抖音 / 小红书 / B站 通用备用",
+      "url": "https://www.vidoglo.com/",
+      "platforms": ["抖音", "小红书", "B站"],
+      "mobileFriendly": true,
+      "priority": 3,
+      "status": "ok",
+      "origin": "verified-fallback",
+      "note": "抖音/小红书等短视频解析备用站"
+    }
+  ]
+}

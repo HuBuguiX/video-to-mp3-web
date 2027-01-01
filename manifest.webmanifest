@@ -1,0 +1,26 @@
+{
+  "name": "视频转MP3 · 离线去片尾",
+  "short_name": "视频转MP3",
+  "description": "纯本地离线把视频号、抖音、相册视频去掉末尾几秒并转成音箱兼容的 MP3",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F5F7",
+  "theme_color": "#07A35B",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
