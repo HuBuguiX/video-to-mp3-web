@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T11:04:49.833Z",
+  "updatedAt": "2027-01-02T00:19:11.560Z",
   "discoveryQueries": [
     "微信视频号 在线下载 免费 支持移动端",
     "视频号分享链接 在线解析下载"
@@ -21,8 +21,8 @@
       "status": "ok",
       "origin": "user-primary",
       "note": "极简直接，复制视频号分享链接粘贴即可下载",
-      "lastCheckedAt": "2027-01-01T11:04:49.020Z",
-      "lastLatencyMs": 609,
+      "lastCheckedAt": "2027-01-02T00:19:10.546Z",
+      "lastLatencyMs": 647,
       "failStreak": 0
     },
     {
@@ -38,8 +38,8 @@
       "status": "ok",
       "origin": "discovered-from-primary",
       "note": "主站页面直连的移动端新版下载入口",
-      "lastCheckedAt": "2027-01-01T11:04:49.524Z",
-      "lastLatencyMs": 502,
+      "lastCheckedAt": "2027-01-02T00:19:11.306Z",
+      "lastLatencyMs": 759,
       "failStreak": 0
     },
     {
@@ -56,8 +56,8 @@
       "status": "ok",
       "origin": "verified-fallback",
       "note": "抖音/小红书等短视频解析备用站",
-      "lastCheckedAt": "2027-01-01T11:04:49.833Z",
-      "lastLatencyMs": 309,
+      "lastCheckedAt": "2027-01-02T00:19:11.560Z",
+      "lastLatencyMs": 253,
       "failStreak": 0
     }
   ]
